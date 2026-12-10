@@ -32,7 +32,7 @@
 | **[Occupancy-confirmation-application](https://github.com/Chorong0130/Occupancy-confirmation-application)** | 연구실 구성원 재실 상태를 한 화면에 보여 주는 키오스크형 Android 앱 | `Java` `Android` |
 | **[morsecode-generater](https://github.com/Chorong0130/morsecode-generater)** | 텍스트와 모스 부호를 양방향으로 바꿔 주는 콘솔 스크립트 | `Python` |
 | **pickle-desk-app** <sub>🔒 비공개</sub> | 토스 프론트 태블릿을 개인용 관제 디스플레이로 쓰는 Android 대시보드 | `Kotlin` `Jetpack Compose` |
-| **EcoGuard** | 졸업작품 — 냉난방 에너지 누출 감지 시스템 (PM) | `—` |
+| **[EcoGuard](https://github.com/Chorong0130/EcoGuard)** | 졸업작품 — 냉난방 에너지 누출 감지 시스템 (PM) | `—` |
 
 ## 🧰 다루는 것
 
