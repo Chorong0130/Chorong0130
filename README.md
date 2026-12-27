@@ -1,10 +1,10 @@
 <div align="center">
 
-# 안녕하세요, 윤수인입니다 👋
+# 안녕하세요, 데브윤입니다 👋
 
 **배운 것을 직접 써 볼 수 있는 물건으로 만드는 사람**
 
-대진대학교 컴퓨터공학전공 · 교직 이수 (2027년 2월 졸업 예정)
+데브윤 (dev._.yoon) · 웹·앱 인디 개발
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
@@ -22,7 +22,7 @@
 
 ---
 
-학교 현장에서 쓸 수 있는 앱, 매일 열어 보는 봇, 공공데이터로 만든 작은 도구처럼
+교육 현장에서 쓸 수 있는 앱, 매일 열어 보는 봇, 공공데이터로 만든 작은 도구처럼
 **누군가 실제로 쓰는 결과물**을 만드는 쪽에 관심이 있습니다.
 
 ## 🚀 주요 프로젝트
@@ -35,7 +35,7 @@
 | **[Occupancy-confirmation-application](https://github.com/Chorong0130/Occupancy-confirmation-application)** | 연구실 구성원 재실 상태를 한 화면에 보여 주는 키오스크형 Android 앱 | `Java` `Android` |
 | **[morsecode-generater](https://github.com/Chorong0130/morsecode-generater)** | 텍스트와 모스 부호를 양방향으로 바꿔 주는 콘솔 스크립트 | `Python` |
 | **pickle-desk-app** — [Pickle Desk · 피클 관제탑](https://github.com/Chorong0130/pickle-desk-app) | 폐기된 POS 단말(토스 프론트 1.5)을 리니지OS와 Jetpack Compose 앱으로 되살려 쓰는 개인 관제 디스플레이 (앱 + 라즈베리파이4 8GB 홈서버) | `Kotlin` `Jetpack Compose` `Python` `Cloudflare Tunnel` |
-| **[EcoGuard](https://github.com/Chorong0130/EcoGuard)** | 졸업작품 — 냉난방 에너지 누출 감지·자동 차단 시스템 (PM) | `Node.js` `Express` `React` `MySQL` `Python` `Raspberry Pi` |
+| **[EcoGuard](https://github.com/Chorong0130/EcoGuard)** | 캡스톤 팀 프로젝트 — 냉난방 에너지 누출 감지·자동 차단 시스템 (PM) | `Node.js` `Express` `React` `MySQL` `Python` `Raspberry Pi` |
 
 ## 🌐 데브윤 (dev._.yoon) — 웹 프로젝트
 
