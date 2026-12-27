@@ -46,7 +46,7 @@
 | **[온라인 담타 · ok-sang](https://github.com/Chorong0130/ok-sang)** | 불을 붙이고 꾹 눌러 한 모금, 손을 떼면 연기가 퍼지는 Three.js 3D 옥상 — 3·5분 담타 타이머와 5분 뒤 사라지는 익명 한 줄 라운지 (19+) | [체험 ↗](https://ok-sang.pages.dev/) | `HTML` `Three.js` `Python` |
 | **[땡! 5과일 · bell-five](https://github.com/Chorong0130/bell-five)** | 과일 카드로 하는 온라인 할리갈리 — AI 봇 연습, 4자리 방 코드로 최대 4명 실시간 멀티 | [체험 ↗](https://bell-five.pages.dev/) | `HTML` `JavaScript` `Python` |
 | **[굿바이 2026 · 웰컴 2027](https://github.com/Chorong0130/goodbye-2026)** | 2027년 1월 1일 0시에 열리는 연말 타임캡슐 — 한마디 담기, 1080×1350 공유 카드 PNG, PWA·Web Push 알림 | [체험 ↗](https://goodbye-2026.pages.dev/) | `HTML` `JavaScript` `PWA` `Python` |
-| **[서울 카풀 미터기 · seoul-carpool-meter](https://github.com/Chorong0130/seoul-carpool-meter)** | 서울 중형택시 요율 기준 카풀 미터기 — 거리·시간 동시병산, 야간(20·40%)·시계외(20%) 할증, 택시 영수증 PNG | — | `HTML` `JavaScript` |
+| **[서울 카풀 미터기 · seoul-carpool-meter](https://github.com/Chorong0130/seoul-carpool-meter)** | 서울 중형택시 요율 기준 카풀 미터기 — 거리·시간 동시병산, 야간(20·40%)·시계외(20%) 할증, 택시 영수증 PNG | [체험 ↗](https://seoul-carpool-meter.pages.dev/) | `HTML` `JavaScript` |
 
 ## 🧰 다루는 것
 
