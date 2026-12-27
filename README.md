@@ -34,7 +34,7 @@
 | **[javametrodroid](https://github.com/Chorong0130/javametrodroid)** | 서울 열린데이터광장 API로 지하철 실시간 도착 정보를 조회하는 Android 앱 | `Java` `Android` `OkHttp` `Gson` |
 | **[Occupancy-confirmation-application](https://github.com/Chorong0130/Occupancy-confirmation-application)** | 연구실 구성원 재실 상태를 한 화면에 보여 주는 키오스크형 Android 앱 | `Java` `Android` |
 | **[morsecode-generater](https://github.com/Chorong0130/morsecode-generater)** | 텍스트와 모스 부호를 양방향으로 바꿔 주는 콘솔 스크립트 | `Python` |
-| **pickle-desk-app** — [Pickle Desk · 피클 관제탑](https://github.com/Chorong0130/pickle-desk-app) | 폐기된 POS 단말(토스 프론트 1.5)을 리니지OS와 Jetpack Compose 앱으로 되살려 쓰는 개인 관제 디스플레이 (앱 + 집 PC 홈서버) | `Kotlin` `Jetpack Compose` `Python` `Cloudflare Tunnel` |
+| **pickle-desk-app** — [Pickle Desk · 피클 관제탑](https://github.com/Chorong0130/pickle-desk-app) | 폐기된 POS 단말(토스 프론트 1.5)을 리니지OS와 Jetpack Compose 앱으로 되살려 쓰는 개인 관제 디스플레이 (앱 + 라즈베리파이4 8GB 홈서버) | `Kotlin` `Jetpack Compose` `Python` `Cloudflare Tunnel` |
 | **[EcoGuard](https://github.com/Chorong0130/EcoGuard)** | 졸업작품 — 냉난방 에너지 누출 감지·자동 차단 시스템 (PM) | `Node.js` `Express` `React` `MySQL` `Python` `Raspberry Pi` |
 
 ## 🌐 데브윤 (dev.yoon) — 웹 프로젝트
